@@ -58,9 +58,7 @@ I enjoy building responsive websites, working with backend APIs and developing a
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=satyam7vishwakarma&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=satyam7vishwakarma&layout=compact&theme=tokyonight&hide_border=true" />
 
 <img width="70%" src="https://streak-stats.demolab.com?user=satyam7vishwakarma&theme=tokyonight&hide_border=true" />
 
@@ -70,7 +68,7 @@ I enjoy building responsive websites, working with backend APIs and developing a
 
 ## Contribution Activity
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=satyam7vishwakarma&theme=tokyo-night&hide_border=true)](https://github.com/satyam7vishwakarma)
+[View my GitHub contribution activity](https://github.com/satyam7vishwakarma#js-contribution-activity)
 
 ---
 
